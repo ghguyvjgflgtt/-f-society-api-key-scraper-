@@ -1,0 +1,23 @@
+## Legal / Disclaimer
+
+This tool is provided for **educational and defensive security research** —
+to help developers and security teams find leaked API keys in public sources
+and rotate them.
+
+- It only reads **publicly available** data (public GitHub API endpoints,
+  public gists, public paste sites, public search results).
+- Found keys are deposited locally into `apikeys.txt` / `leaks.db`; nothing
+  is transmitted anywhere except the key-validity probe described below.
+- `--validate` sends a found key to its provider only to check whether the
+  provider accepts it (an auth check, e.g. HTTP 401 vs 200). It does not use
+  the key to access data, spend credits, or perform any action.
+- Do **not** use discovered credentials to access accounts, APIs, or data you
+  do not own or have permission to test. Using someone else's key is
+  unauthorized access in most jurisdictions.
+- Do **not** commit `apikeys.txt`, `leaks.txt`, or `leaks.db` (already
+  ignored in `.gitignore`).
+
+By using this software you accept responsibility for complying with the
+laws, terms of service, and rate limits that apply to you. The authors
+provide this code "as is" with no warranty and accept no liability for
+misuse or damages.
